@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Datenschutzerklärung der UTO-Heuried GmbH gemäss Schweizer DSG.">
+  <meta name="robots" content="index, follow" />
+  <title>Datenschutzerklärung | UTO-Heuried GmbH</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .legal-page-nav {
+      background: var(--white);
+      border-bottom: 1px solid var(--gray-100);
+      box-shadow: var(--shadow-sm);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .legal-page-nav .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+    }
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: .875rem;
+      font-weight: 600;
+      color: var(--blue);
+      padding: 8px 16px;
+      border: 1.5px solid var(--blue);
+      border-radius: var(--radius);
+      transition: background var(--transition), color var(--transition);
+    }
+    .back-link:hover {
+      background: var(--blue);
+      color: var(--white);
+    }
+    .back-link .arrow { font-size: 1rem; }
+    .legal-page-brand {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--blue);
+    }
+    .legal-page-content {
+      padding: 72px 0 96px;
+      background: var(--off-white);
+      min-height: calc(100vh - 140px);
+    }
+    .lang-switcher-inline {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--gray-50);
+      border: 1px solid var(--gray-100);
+      border-radius: 20px;
+      padding: 4px;
+    }
+    .lang-btn {
+      padding: 4px 12px;
+      border-radius: 16px;
+      font-size: .78rem;
+      font-weight: 700;
+      letter-spacing: .05em;
+      cursor: pointer;
+      border: none;
+      background: transparent;
+      color: var(--gray-400);
+      transition: background var(--transition), color var(--transition);
+    }
+    .lang-btn.active { background: var(--blue); color: var(--white); }
+    .lang-btn:hover:not(.active) { color: var(--blue); }
+    .legal-page-footer {
+      background: var(--gray-800);
+      color: rgba(255,255,255,.5);
+      text-align: center;
+      padding: 20px;
+      font-size: .8rem;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Back-navigation bar -->
+<nav class="legal-page-nav" aria-label="Page navigation">
+  <div class="container">
+    <div class="nav-inner">
+      <span class="legal-page-brand">UTO-Heuried GmbH</span>
+      <div style="display:flex;align-items:center;gap:16px;">
+        <div class="lang-switcher-inline" role="group" aria-label="Language selection">
+          <button class="lang-btn active" data-lang="de" aria-label="Deutsch">DE</button>
+          <button class="lang-btn"        data-lang="en" aria-label="English">EN</button>
+        </div>
+        <a href="index.html" class="back-link" data-i18n="back.link">
+          <span class="arrow">←</span>
+          <span data-i18n="back.text">Zurück zur Hauptseite</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Content -->
+<main class="legal-page-content" id="main-content">
+  <div class="container">
+
+    <span class="section-label" data-i18n="priv.label">Rechtliches</span>
+    <div class="section-divider"></div>
+    <h1 class="section-title" data-i18n="priv.title">Datenschutzerklärung</h1>
+
+    <div class="legal-box">
+      <h3 data-i18n="priv.h1">1. Verantwortliche Stelle</h3>
+      <p data-i18n="priv.p1">Verantwortlich für die Datenbearbeitung auf dieser Website ist die UTO-Heuried GmbH, Birmensdorferstrasse 280, 8055 Zürich (nachfolgend «wir» oder «Unternehmen»). Diese Datenschutzerklärung gilt gemäss dem Schweizer Bundesgesetz über den Datenschutz (DSG, revidierte Fassung ab 1. September 2023).</p>
+
+      <h3 data-i18n="priv.h2">2. Erhobene Daten über das Kontaktformular</h3>
+      <p data-i18n="priv.p2">Wenn Sie unser Kontaktformular verwenden, erheben wir folgende personenbezogene Daten: Name, E-Mail-Adresse, Telefonnummer (fakultativ), Betreff und Nachrichteninhalt. Diese Daten werden ausschliesslich zur Beantwortung Ihrer Anfrage verwendet und nicht an Dritte weitergegeben.</p>
+
+      <h3 data-i18n="priv.h3">3. Zweck und Rechtsgrundlage der Bearbeitung</h3>
+      <p data-i18n="priv.p3">Die Daten werden auf Grundlage eines überwiegenden berechtigten Interesses (Art. 31 Abs. 1 DSG) bzw. zur Vertragserfüllung (Art. 31 Abs. 2 lit. a DSG) bearbeitet. Ihr Interesse an einer Beratungsanfrage begründet die Notwendigkeit der Datenerhebung.</p>
+
+      <h3 data-i18n="priv.h4">4. Aufbewahrungsdauer</h3>
+      <p data-i18n="priv.p4">Ihre Kontaktdaten werden so lange aufbewahrt, wie dies für die Bearbeitung Ihres Anliegens erforderlich ist, höchstens jedoch 10 Jahre gemäss Schweizer Aufbewahrungspflichten. Danach werden die Daten sicher gelöscht.</p>
+
+      <h3 data-i18n="priv.h5">5. Ihre Rechte</h3>
+      <p data-i18n="priv.p5">Sie haben das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Bearbeitung Ihrer personenbezogenen Daten. Bitte richten Sie entsprechende Anfragen schriftlich an uto-heuried@bluewin.ch. Bei Streitigkeiten können Sie sich an den Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB) wenden.</p>
+
+      <h3 data-i18n="priv.h6">6. Cookies &amp; Tracking</h3>
+      <p data-i18n="priv.p6">Diese Website verwendet keine Tracking-Cookies und keine Analyse-Tools von Drittanbietern. Es findet keine Auswertung Ihres Nutzerverhaltens statt.</p>
+    </div>
+
+    <!-- Bottom back-link -->
+    <div style="margin-top:48px;">
+      <a href="index.html" class="back-link">
+        <span class="arrow">←</span>
+        <span data-i18n="back.text">Zurück zur Hauptseite</span>
+      </a>
+    </div>
+
+  </div>
+</main>
+
+<footer class="legal-page-footer">
+  <span data-i18n="foot.copy">© 2024 UTO-Heuried GmbH · Alle Rechte vorbehalten</span>
+</footer>
+
+<script>
+(function () {
+  const T = {
+    de: {
+      'priv.label': 'Rechtliches',
+      'priv.title': 'Datenschutzerklärung',
+      'priv.h1': '1. Verantwortliche Stelle',
+      'priv.p1': 'Verantwortlich für die Datenbearbeitung auf dieser Website ist die UTO-Heuried GmbH, Birmensdorferstrasse 280, 8055 Zürich (nachfolgend «wir» oder «Unternehmen»). Diese Datenschutzerklärung gilt gemäss dem Schweizer Bundesgesetz über den Datenschutz (DSG, revidierte Fassung ab 1. September 2023).',
+      'priv.h2': '2. Erhobene Daten über das Kontaktformular',
+      'priv.p2': 'Wenn Sie unser Kontaktformular verwenden, erheben wir folgende personenbezogene Daten: Name, E-Mail-Adresse, Telefonnummer (fakultativ), Betreff und Nachrichteninhalt. Diese Daten werden ausschliesslich zur Beantwortung Ihrer Anfrage verwendet und nicht an Dritte weitergegeben.',
+      'priv.h3': '3. Zweck und Rechtsgrundlage der Bearbeitung',
+      'priv.p3': 'Die Daten werden auf Grundlage eines überwiegenden berechtigten Interesses (Art. 31 Abs. 1 DSG) bzw. zur Vertragserfüllung (Art. 31 Abs. 2 lit. a DSG) bearbeitet. Ihr Interesse an einer Beratungsanfrage begründet die Notwendigkeit der Datenerhebung.',
+      'priv.h4': '4. Aufbewahrungsdauer',
+      'priv.p4': 'Ihre Kontaktdaten werden so lange aufbewahrt, wie dies für die Bearbeitung Ihres Anliegens erforderlich ist, höchstens jedoch 10 Jahre gemäss Schweizer Aufbewahrungspflichten. Danach werden die Daten sicher gelöscht.',
+      'priv.h5': '5. Ihre Rechte',
+      'priv.p5': 'Sie haben das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Bearbeitung Ihrer personenbezogenen Daten. Bitte richten Sie entsprechende Anfragen schriftlich an uto-heuried@bluewin.ch. Bei Streitigkeiten können Sie sich an den Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB) wenden.',
+      'priv.h6': '6. Cookies & Tracking',
+      'priv.p6': 'Diese Website verwendet keine Tracking-Cookies und keine Analyse-Tools von Drittanbietern. Es findet keine Auswertung Ihres Nutzerverhaltens statt.',
+      'back.text': 'Zurück zur Hauptseite',
+      'foot.copy': '© 2024 UTO-Heuried GmbH · Alle Rechte vorbehalten',
+    },
+    en: {
+      'priv.label': 'Legal',
+      'priv.title': 'Privacy Policy',
+      'priv.h1': '1. Data Controller',
+      'priv.p1': 'Responsible for data processing on this website is UTO-Heuried GmbH, Birmensdorferstrasse 280, 8055 Zurich (hereinafter "we" or "Company"). This privacy policy applies in accordance with the Swiss Federal Act on Data Protection (FADP, revised version as of 1 September 2023).',
+      'priv.h2': '2. Data Collected via the Contact Form',
+      'priv.p2': 'When you use our contact form, we collect the following personal data: name, email address, telephone number (optional), subject, and message content. This data is used exclusively to respond to your enquiry and is not passed on to third parties.',
+      'priv.h3': '3. Purpose and Legal Basis for Processing',
+      'priv.p3': 'Data is processed on the basis of a predominantly legitimate interest (Art. 31 para. 1 FADP) or for the performance of a contract (Art. 31 para. 2 lit. a FADP). Your interest in a consulting enquiry justifies the necessity of data collection.',
+      'priv.h4': '4. Retention Period',
+      'priv.p4': 'Your contact data will be retained for as long as necessary to process your matter, but for no longer than 10 years in accordance with Swiss retention obligations. After this period, the data will be securely deleted.',
+      'priv.h5': '5. Your Rights',
+      'priv.p5': 'You have the right to access, rectify, erase, and restrict the processing of your personal data. Please address relevant requests in writing to uto-heuried@bluewin.ch. In the event of a dispute, you may contact the Federal Data Protection and Information Commissioner (FDPIC).',
+      'priv.h6': '6. Cookies & Tracking',
+      'priv.p6': 'This website does not use tracking cookies or third-party analytics tools. No analysis of your user behaviour takes place.',
+      'back.text': 'Back to Main Page',
+      'foot.copy': '© 2024 UTO-Heuried GmbH · All rights reserved',
+    }
+  };
+
+  let lang = localStorage.getItem('uto-lang') || 'de';
+
+  function apply(l) {
+    const t = T[l];
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const k = el.getAttribute('data-i18n');
+      if (t[k] !== undefined) el.textContent = t[k];
+    });
+    document.querySelectorAll('.lang-btn').forEach(b =>
+      b.classList.toggle('active', b.dataset.lang === l));
+    document.documentElement.lang = l;
+    lang = l;
+    localStorage.setItem('uto-lang', l);
+  }
+
+  document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('.lang-btn').forEach(b =>
+      b.addEventListener('click', () => apply(b.dataset.lang)));
+    apply(lang);
+  });
+})();
+</script>
+</body>
+</html>

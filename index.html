@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="UTO-Heuried GmbH – Steuer- und Finanzberatung in Zürich. Steuererklärungen, Buchhaltung, Vorsorgeberatung für Private, Selbständige und KMU.">
+  <meta name="robots" content="index, follow" />
+  <title>UTO-Heuried GmbH | Steuer- und Finanzberatung Zürich</title>
+
+  <!-- Preconnect for Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════
+     NAVIGATION
+════════════════════════════════════════════════════════════ -->
+<nav id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="container">
+    <div class="nav-inner">
+
+      <!-- Brand -->
+      <a href="#home" class="nav-brand" aria-label="UTO-Heuried GmbH – Home">
+        <span class="brand-name">UTO-Heuried GmbH</span>
+        <span class="brand-sub" data-i18n="nav.brand-sub">Steuer- und Finanzberatung</span>
+      </a>
+
+      <!-- Links -->
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#home"       data-i18n="nav.home">Home</a></li>
+        <li><a href="#tax-returns" data-i18n="nav.tax">Steuererklärung</a></li>
+        <li><a href="#retirement" data-i18n="nav.retirement">Vorsorgeberatung</a></li>
+        <li><a href="#contact"    data-i18n="nav.contact">Kontakt</a></li>
+      </ul>
+
+      <!-- Language Switcher -->
+      <div class="lang-switcher" role="group" aria-label="Language selection">
+        <button class="lang-btn active" data-lang="de" aria-label="Deutsch">DE</button>
+        <button class="lang-btn"        data-lang="en" aria-label="English">EN</button>
+      </div>
+
+      <!-- Hamburger -->
+      <button class="nav-toggle" id="nav-toggle"
+              aria-controls="nav-links" aria-expanded="false"
+              aria-label="Menü öffnen">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+  </div>
+</nav>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     HERO / HOME
+════════════════════════════════════════════════════════════ -->
+<section id="home" aria-labelledby="hero-heading">
+  <div class="container">
+
+    <div class="hero-badge">
+      <span class="dot"></span>
+      <span data-i18n="hero.badge">Zürich · Gegründet 2004</span>
+    </div>
+
+    <h1 id="hero-heading" class="hero-headline">
+      <span data-i18n="hero.h1">Steuer- und Finanzberatung</span><br>
+      <span data-i18n="hero.h1-span">UTO-Heuried GmbH</span>
+    </h1>
+
+    <p class="hero-sub" data-i18n="hero.sub">
+      Wir erbringen umfassende Leistungen für Private, Selbständige sowie kleinere Unternehmen in der gesamten Schweiz.
+    </p>
+
+    <p class="hero-intro" data-i18n="hero.intro">
+      Herzlich Willkommen bei der Steuer- und Finanzberatung UTO-Heuried GmbH. Wir, ein kleines Treuhandbüro in Zürich, bieten Ihnen sorgfältige und kompetente Steuererklärungen, Buchhaltungen als auch optimierte Jahresabschlüsse sowie Beratungen bei Versicherungen, Vorsorgen, Firmenneugründungen und Finanzen. Um Ihnen eine optimale und individuelle Beratung zu garantieren, legen wir grossen Wert auf die enge Zusammenarbeit mit dem Kunden. Einfach, effizient und zu fairen Preisen!
+    </p>
+
+    <div class="hero-actions">
+      <a href="#contact" class="btn btn-white" data-i18n="hero.cta1">Unsere Preisliste</a>
+      <a href="#contact" class="btn btn-outline" style="border-color:rgba(255,255,255,.5);color:#fff;"
+         data-i18n="hero.cta2">Kontaktieren Sie uns</a>
+    </div>
+
+    <div class="hero-stats" aria-label="Key facts">
+      <div class="stat-item">
+        <div class="stat-num">20+</div>
+        <div class="stat-label" data-i18n="hero.stat1">Jahre Erfahrung</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">🇨🇭</div>
+        <div class="stat-label" data-i18n="hero.stat2">Ganz Schweiz</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">✓</div>
+        <div class="stat-label" data-i18n="hero.stat3">Faire Preise</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     SERVICES OVERVIEW
+════════════════════════════════════════════════════════════ -->
+<section id="services" aria-labelledby="services-heading">
+  <div class="container">
+
+    <span class="section-label" data-i18n="svc.label">Leistungen</span>
+    <div class="section-divider"></div>
+    <h2 id="services-heading" class="section-title" data-i18n="svc.title">Was wir für Sie tun</h2>
+    <p class="section-subtitle" data-i18n="svc.subtitle">
+      Von der Steuererklärung bis zur Vorsorgeplanung – alles aus einer Hand.
+    </p>
+
+    <div class="services-grid">
+
+      <!-- Card: Tax Returns -->
+      <article class="service-card">
+        <div class="service-icon" aria-hidden="true">📋</div>
+        <h3 data-i18n="svc.tax.title">Steuererklärung</h3>
+        <p data-i18n="svc.tax.text">
+          Kompetente und sorgfältige Bearbeitung Ihrer Steuererklärung – für Private, Selbständige und KMU in der ganzen Schweiz.
+        </p>
+        <a href="#tax-returns" class="read-more" data-i18n="svc.tax.more">Mehr erfahren →</a>
+      </article>
+
+      <!-- Card: Retirement -->
+      <article class="service-card">
+        <div class="service-icon" aria-hidden="true">🏦</div>
+        <h3 data-i18n="svc.ret.title">Vorsorgeberatung</h3>
+        <p data-i18n="svc.ret.text">
+          Individuelle Planung Ihrer Altersvorsorge – 1., 2. und 3. Säule – zugeschnitten auf Ihre persönliche Situation.
+        </p>
+        <a href="#retirement" class="read-more" data-i18n="svc.ret.more">Mehr erfahren →</a>
+      </article>
+
+      <!-- Card: Bookkeeping -->
+      <article class="service-card">
+        <div class="service-icon" aria-hidden="true">📊</div>
+        <h3 data-i18n="svc.book.title">Buchhaltung</h3>
+        <p data-i18n="svc.book.text">
+          Professionelle Buchführung und optimierte Jahresabschlüsse für Einzelfirmen und kleinere Unternehmen.
+        </p>
+        <a href="#contact" class="read-more" data-i18n="svc.book.more">Mehr erfahren →</a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     TAX RETURNS — DETAIL
+════════════════════════════════════════════════════════════ -->
+<section id="tax-returns" aria-labelledby="tax-heading">
+  <div class="container">
+
+    <span class="section-label" data-i18n="tax.label">Leistung</span>
+    <div class="section-divider"></div>
+    <h2 id="tax-heading" class="section-title" data-i18n="tax.title">Steuererklärung</h2>
+
+    <div class="detail-grid">
+
+      <div class="detail-text">
+        <p data-i18n="tax.text">
+          Zerbrechen Sie sich nicht weiterhin den Kopf über Ihre komplizierte Steuererklärung und lassen Sie uns Ihre Steuerangelegenheiten effizient erledigen. Unser Steuerspezialist informiert Sie ausführlich darüber, worauf Sie achten müssen, um Ihre Steuerbelastung optimieren zu können. Aufgrund dessen legen wir hohen Wert auf unsere individuelle Kundenberatung. Falls Sie nun Ihre Steuererklärung von uns erledigen lassen wollen, kontaktieren Sie uns doch oder schicken Sie uns Ihre Steuerunterlagen per Post. Bitte vergessen Sie nicht, die entsprechenden Unterlagen beizulegen.
+        </p>
+        <a href="#contact" class="btn btn-primary" style="margin-top:24px;" data-i18n="tax.cta">Jetzt Kontakt aufnehmen</a>
+      </div>
+
+      <aside class="detail-aside" aria-label="Required documents">
+        <p class="aside-title" data-i18n="tax.aside">Typische Unterlagen</p>
+        <ul class="check-list">
+          <li data-i18n="tax.doc1">Lohnausweis / Rentenbescheid</li>
+          <li data-i18n="tax.doc2">Bankbelege &amp; Vermögensauszüge</li>
+          <li data-i18n="tax.doc3">Versicherungspolicen</li>
+          <li data-i18n="tax.doc4">Belege für Abzüge (Berufskosten, Krankheit etc.)</li>
+          <li data-i18n="tax.doc5">Vorjährige Steuererklärung</li>
+          <li data-i18n="tax.doc6">Belege für Liegenschaftskosten (falls zutreffend)</li>
+        </ul>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     RETIREMENT PLANNING — DETAIL
+════════════════════════════════════════════════════════════ -->
+<section id="retirement" aria-labelledby="ret-heading">
+  <div class="container">
+
+    <span class="section-label" data-i18n="ret.label">Leistung</span>
+    <div class="section-divider"></div>
+    <h2 id="ret-heading" class="section-title" data-i18n="ret.title">Vorsorgeberatung</h2>
+
+    <div class="detail-grid">
+
+      <div class="detail-text">
+        <p data-i18n="ret.text1">
+          Man kann nie früh genug anfangen seine Zukunft zu planen. Daher denken sie rechtzeitig an Ihr Leben nach der Pensionierung. Durch einen Vorsorge können Sie unbeschwert Ihre Zeit nach der Pensionierung geniessen und müssen sich keine Gedanken mehr über Ihre Finanzsituation machen.
+        </p>
+        <p data-i18n="ret.text2">
+          Wir begleiten Sie durch individuelle, genaue, optimale Kundenberatung auf der Suche nach einer massgeschneiderten Vorsorge nur für Sie. Egal ob nun eine gebundene, freie Vorsorge, Lebensversicherung oder eine 2. Säule etc. wir bieten Ihnen alles aus dem Vorsorgesystem der Schweiz.
+        </p>
+        <p data-i18n="ret.text3">
+          Die 3. Säule ist zwar freiwillig, dennoch eine sehr wichtige Ergänzung zu den Leistungen der 1. (AHV/IV) und der 2. (Pensionskasse, BVG) Säule.
+        </p>
+
+        <!-- Pillar Cards -->
+        <div class="pillar-cards" aria-label="Swiss pension pillars">
+          <div class="pillar-card">
+            <div class="pillar-num" data-i18n="ret.p1.num">1. Säule</div>
+            <div class="pillar-name" data-i18n="ret.p1.name">AHV / IV</div>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-num" data-i18n="ret.p2.num">2. Säule</div>
+            <div class="pillar-name" data-i18n="ret.p2.name">Pensionskasse BVG</div>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-num" data-i18n="ret.p3.num">3. Säule</div>
+            <div class="pillar-name" data-i18n="ret.p3.name">Privat &amp; freiwillig</div>
+          </div>
+        </div>
+
+        <a href="#contact" class="btn btn-primary" style="margin-top:28px;" data-i18n="ret.cta">Jetzt Kontakt aufnehmen</a>
+      </div>
+
+      <div>
+        <!-- Benefits -->
+        <aside class="detail-aside" aria-label="Key insurance benefits">
+          <p class="aside-title" data-i18n="ret.benefits">Wichtige Versicherungsleistungen</p>
+          <ul class="check-list">
+            <li data-i18n="ret.b1">Altersleistungen ab Pensionierungsalter</li>
+            <li data-i18n="ret.b2">Todesfallleistungen für Hinterbliebene</li>
+            <li data-i18n="ret.b3">Erwerbsunfähigkeitsrente bei Invalidität</li>
+            <li data-i18n="ret.b4">Kapitalauszahlung bei Erreichen des Rentenalters</li>
+          </ul>
+        </aside>
+
+        <!-- Withdrawal Conditions -->
+        <aside class="detail-aside" style="margin-top:20px;" aria-label="Early withdrawal conditions">
+          <p class="aside-title" data-i18n="ret.withdraw">Vorbezugsmöglichkeiten</p>
+          <ul class="check-list">
+            <li data-i18n="ret.w1">Erreichen des ordentlichen AHV-Rentenalters</li>
+            <li data-i18n="ret.w2">Erwerb von selbst genutztem Wohneigentum (WEF)</li>
+            <li data-i18n="ret.w3">Aufnahme einer selbständigen Erwerbstätigkeit</li>
+            <li data-i18n="ret.w4">Definitive Ausreise aus der Schweiz</li>
+            <li data-i18n="ret.w5">Invalidität ab einem Invaliditätsgrad von 70%</li>
+            <li data-i18n="ret.w6">Todesfall – Leistung an Begünstigte</li>
+            <li data-i18n="ret.w7">Freizügigkeitsfall (Austritt aus der Pensionskasse)</li>
+            <li data-i18n="ret.w8">Rückzahlung eines WEF-Vorbezugs</li>
+          </ul>
+        </aside>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     CONTACT
+════════════════════════════════════════════════════════════ -->
+<section id="contact" aria-labelledby="contact-heading">
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- Contact Info -->
+      <div class="contact-info">
+        <span class="section-label" style="color:rgba(255,255,255,.6);" data-i18n="con.label">Kontakt</span>
+        <div class="section-divider" style="background:rgba(255,255,255,.3);"></div>
+        <h2 id="contact-heading" class="section-title" data-i18n="con.title">Sprechen Sie uns an</h2>
+        <p class="section-subtitle" data-i18n="con.subtitle">
+          Wir freuen uns auf Ihre Nachricht. Kontaktieren Sie uns telefonisch, per E-Mail oder nutzen Sie das Formular.
+        </p>
+
+        <address style="font-style:normal;">
+          <div class="contact-item">
+            <div class="contact-item-icon" aria-hidden="true">📍</div>
+            <div>
+              <div class="contact-item-label" data-i18n="con.addr">Adresse</div>
+              <div class="contact-item-value">
+                UTO-Heuried GmbH<br>
+                Birmensdorferstrasse 280<br>
+                8055 Zürich
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-icon" aria-hidden="true">📞</div>
+            <div>
+              <div class="contact-item-label" data-i18n="con.phone">Telefon</div>
+              <div class="contact-item-value">
+                <a href="tel:+41444503035" style="color:inherit;">044 450 30 35 / 36</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-icon" aria-hidden="true">📱</div>
+            <div>
+              <div class="contact-item-label" data-i18n="con.mobile">Mobile</div>
+              <div class="contact-item-value">
+                <a href="tel:+41764158559" style="color:inherit;">076 415 85 59</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-icon" aria-hidden="true">✉️</div>
+            <div>
+              <div class="contact-item-label" data-i18n="con.email">E-Mail</div>
+              <div class="contact-item-value">
+                <a href="mailto:uto-heuried@bluewin.ch" style="color:inherit;">uto-heuried@bluewin.ch</a>
+              </div>
+            </div>
+          </div>
+        </address>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="contact-form" role="region" aria-label="Contact form">
+        <form id="contact-form" novalidate>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="f-name" data-i18n="form.name">Name</label>
+              <input type="text" id="f-name" name="name"
+                     data-i18n-placeholder="form.name"
+                     placeholder="Name" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="f-email" data-i18n="form.email">E-Mail</label>
+              <input type="email" id="f-email" name="email"
+                     data-i18n-placeholder="form.email"
+                     placeholder="E-Mail" required autocomplete="email" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="f-phone" data-i18n="form.phone">Telefon</label>
+              <input type="tel" id="f-phone" name="phone"
+                     data-i18n-placeholder="form.phone"
+                     placeholder="Telefon" autocomplete="tel" />
+            </div>
+            <div class="form-group">
+              <label for="f-subject" data-i18n="form.subject">Betreff</label>
+              <input type="text" id="f-subject" name="subject"
+                     data-i18n-placeholder="form.subject"
+                     placeholder="Betreff" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="f-message" data-i18n="form.message">Nachricht</label>
+            <textarea id="f-message" name="message"
+                      data-i18n-placeholder="form.message"
+                      placeholder="Nachricht" required rows="5"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+            <span data-i18n="form.submit">Nachricht senden</span>
+          </button>
+
+        </form>
+
+        <div class="form-success" id="form-success" role="alert" aria-live="polite">
+          Vielen Dank! Ihre Nachricht wurde gesendet. Wir melden uns bald.
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════════════════════ -->
+<footer role="contentinfo">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">UTO-Heuried GmbH · Zürich</div>
+      <ul class="footer-links" role="list">
+        <li><a href="datenschutz.html" data-i18n="foot.privacy">Datenschutzerklärung</a></li>
+        <li><a href="agb.html"        data-i18n="foot.agb">AGB</a></li>
+        <li><a href="#contact" data-i18n="foot.contact">Kontakt</a></li>
+      </ul>
+    </div>
+    <p class="footer-copy" data-i18n="foot.copy">© 2024 UTO-Heuried GmbH · Alle Rechte vorbehalten</p>
+  </div>
+</footer>
+
+
+<!-- Back to top -->
+<button id="back-top" aria-label="Zurück nach oben">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
